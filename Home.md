@@ -1,1 +1,1 @@
-[点击查看](https://github.com/Dovar66/DRouter/blob/master/README.md)
+[点击查看README](https://github.com/Dovar66/DRouter/blob/master/README.md)
